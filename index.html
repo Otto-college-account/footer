@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lek med divvar</title>
+  <style>
+    .header {
+    background-color: aqua;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.content {
+    margin: 15px;
+    padding: 20px;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+.footer {
+    background-color: aqua;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+}
+
+.footer2 {
+  background-color: aqua;
+  color: white;
+  padding: 10px;
+  text-align: center;
+/*  position: sticky; */
+  float: left;
+  left: 0;
+  bottom: 0;
+  width: 33.33%;
+}
+
+/* copy pasted code from sum website*/
+
+* {
+  box-sizing: border-box;
+}
+
+/* Create two equal columns that float next to each other */
+.column {
+  float: left;
+  width: 33.33%;
+  padding: 10px;
+}
+
+/* Clear floats after the columns */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* copy pasted code from sum website*/
+
+.test {
+  text-align: center;
+  color: pink;
+  padding: 10px;
+  margin: 15px;
+  background-color: black;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.test2 {
+  text-align: left;
+  background-color: red;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  border: 5px solid black;
+  border-radius: 5px;
+  list-style-type: lower-greek;
+  margin: 30px;
+  margin-bottom: 80px;
+}
+
+div:hover {
+  background: purple;
+}
+
+  </style>
+</head>
+
+<body>
+
+  <div class="header">
+    <h1>Välkommen till min fantastiska sida!</h1>
+  </div>
+  <div class="content">
+    <h2>Om Mig</h2>
+    <p>Jag är en fantastisk person som gillar att skapa webbsidor.</p>
+  </div>
+  <div hover class="test">
+    <h1>Test av att använda en till div</h1>
+    <p>Test 2</p>
+  </div>
+  <div class="test2">
+    <p>Test 3</p>
+    <ol>
+      <li>Punkt ett</li>
+      <li>Punkt två</li>
+      <li>Punkt tre</li>
+    </ol>
+  </div>
+  <h2>Three Equal Columns</h2>
+  <div class="row">
+    <div class="column" style="background-color:#aaa;">
+      <h2>Column 1</h2>
+      <p>Some text..</p>
+    </div>
+    <div class="column" style="background-color:#bbb;">
+      <h2>Column 2</h2>
+      <p>Some text..</p>
+    </div>
+    <div class="column" style="background-color:#aaa;">
+        <h2>Column 3</h2>
+        <p>Some text..</p>
+    </div>
+  </div>
+
+</body>
+
+<footer>
+  <div class="row">
+    <div class="footer2">
+      <p>Footer</p>
+    </div>
+    <div class="footer2" style="background-color:cadetblue">
+      <p>Footer 2</p>
+    </div>
+    <div class="footer2">
+      <p>Footer 3</p>
+    </div>
+  </div>
+</footer>
+
+</html>
